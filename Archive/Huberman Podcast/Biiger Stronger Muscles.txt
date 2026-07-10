@@ -1,0 +1,347 @@
+Muscle size and quality relates to:
+
+Metabolism
+Health
+
+
+Muscle is controlled by:
+
+Upper motor neurons
+* Deliberate movement
+* In the brain
+
+Central Pattern Generators
+* In the spinal chord
+* Control automatic unconscious reflexive movements
+
+Lower motor neurons
+* In the spinal chord
+* Cause muscles to contract
+
+
+
+Nervous system can be used to trigger hypertropy
+Nerve to muscle system controls hypertrophy
+Improving strength, indurance, flexibility, is via improving how
+the nervous syetem controls muscles
+
+
+
+Bicep: Flexor
+Tricep: Extensor
+
+Antagonistic muscles: Two muscles whose movement opposes eachother
+
+Engaging a muscle will disable it's antagonistic partner
+
+
+
+
+How muscles use and create energy
+
+* Normally, muscles use glycolysis; breakdown of glycogen and glucose.
+	* Available sugar resource stored in muscle (glucose)
+	* Glucose/glycogen can be broken down into 3 pyruvates (get a little bit of ATP)
+	* In the presence of oxygen, pyruvates can converted into 28-30 ATP.
+
+If the muscle works too hard or too long, environment can become anaerobic,
+and you'll feel the burn.
+
+If there isn't oxygen in the muscle, pyruvate is broken down into lactate.
+
+"The burn" is acidity in the muscle - lactate is actually a buffer which supresses acidity.
+
+When you feel the burn, lactate is also used as a fuel.
+
+
+
+
+Roughly 10% of the time, you should exercise until you feel the burn.
+* Lactate acts as a hormonal signal
+* Lactate can send signals to the heart, liver, and brain
+* The effects of this can be very positive on these organs
+
+
+If you feel the burn, by breathing, you will bring lactate to the sites of burn
+This will allow lactate to act more as a buffer, fuel, and hormonal signal.
+
+
+You don't want to feel the burn for your whole exercise, you only want to feel it for 
+10% of the time in any given exercise bout.
+
+
+
+How to contract muscles for strength and hypertrophy: Hennemen Size Principle
+* We recruit motor units (connections between nerve and muscle) in a pattern 
+  that staircases from low threshold to high threshold.
+
+* When you pick up something light or heavy, your muscles will use the minimum
+  amount of nerve-to-muscle connectivity and energy to move that object
+
+* If you continue to exert effort, you will tend to recruit more and more 
+  motor units with time
+
+* That process of recruiting more lower neurons, that's when you start to get
+  changes in the muscle. This is what opens the gate for muscles to potentially
+  get stronger and larger
+
+* So the question is, how do you recruit high threshold motor units?
+
+* Weights anywhere from 30-80% can cause changes in the connections from
+  nerve to muscle that lead to strength and hypertrophy. Thus heavy weights can
+  help build hypertrophy and strength, but they're not required. 
+
+  The following parameters will be relevant for strength and hypertrophy gains 
+  (3 major stimuli):
+  * Stress:
+  * Tension:
+  * Damage: 
+
+  * When you stress a muscle properly, give it sufficient tension, or damage the 
+    muscle just enough, there's an adaptive response where myosin is synthesized
+    and gets thicker and the balloons get bigger
+    
+
+
+
+
+
+What is hypertrophy and strength gains?
+* Along length of muscle you have myosin
+* Myosin is surrounded by actin
+* The way muscles get stronger is myosin gets thicker
+* Balloon analogy:
+  * You're holding a bouquet of balloons in your hand
+  * Holding the strings in the middle
+  * Strings aren't all aligned
+  * Strings are filaments
+  * Myosin head is the balloon 
+* Muscle growth/strengthening is that the balloons get bigger
+  and the muscle gets thicker
+* The neuron tells the muscle to get stronger, via chemical release
+  that makes the myosin get thicker
+
+* Everyone has imbalances in how, and which muscles will grow
+* A very good indicator is when muscles you can contract independently
+* If you can contract just that muscle, hard, chances are you have very good
+  upper motor neuron to muscle control
+
+Hypertrophy: Contracting specific muscles in a very unnatural way
+		 Generating localized muscle contraction
+		 Weight does impact - the main factor is localization
+
+Strength:    Using muscle as a system to perform movement
+	       Moving progressively greater loads
+
+For hypertrophy, focus action on a single muscle and avoid spreading out effort. 
+
+
+
+1RM: Maximum weight, full repition, in good form
+
+30-80% 1RM ideal weight range
+Towards 70-80% you will bias your strength gains.
+Towards 30-40% you will bias your hypertrophy gains (and endurance, some claim)
+
+30-80% of 1RM doesn't seem to matter for hypertrophy except at the far ends with one
+is trying to bias for strength.
+
+Regardless of 1RM-percentage, each set need to be performed to failure or near-failure.
+
+
+
+
+HOW MANY SETS PER WEEK
+For untrained individuals (0-2 years), key parameter is enough sets per muscle per week.
+Same is true for trained individuals.
+
+What differs between the two is number of sets.
+
+Untrained: * Range of sets to improve strength ranges from 2-15 or even 20 per week.
+	     * 5 sets per week is what is required to maintain your muscles.
+	     * 10% of sets should be to failure, or 10% of workouts.
+           * The reason most of your sets shouldn't be to actual failure is that it
+             allows you to do a greater volume of work without fatiguing your nervous
+             system.
+
+In summary: 5-15 sets per week per muscle, at 30-80% 1RM with each set to near-failure.
+
+The better you can individually contract a muscle, the less sets you need to do.
+Vice versa for muscles you have trouble individually contracting.
+
+45-60 minute workouts. After 60 minutes, cortisol and inflammatory pathways may become
+not good.
+
+
+Trained:  * More volume may be beneficial, even for muscles you are good at contracting
+          * 5 to maintain, extends all the way out to 25-30 sets per week.
+
+
+
+
+
+RANGE OF MOTION AND SPEED OF MOVEMENT
+
+Learning to move weights as fast as you can improves explosiveness and speed
+Most of that effect is due to changes in neurons, not muscles.
+
+You have to do the weights as fast as you can, but not until failure, as you will
+slow down.
+
+To get stronger and gain, however, you want to go slower and not use momentum, 
+as this isolates the muscle and recruits high treshold motor neurons.
+
+Exactly how slow doesn't matter, so long as you're not recruiting other muscles.
+
+
+
+FOCAL CONTRACTIONS BETWEEN SETS TO INCREASE HYPERTROPHY
+Hard contractions in between sets increase hypertrophy (30 seconds)
+(you have to isolate the specific muscle though)
+
+
+
+OPTIMAL TRAINING TO INCREASE TESTOSTERONE
+<60m will increase testosterone
+>75m and intensity will decrease testosterone and increase cortisol in
+a way that is negative
+
+Ideal training protocol:
+6 sets of 10 repitions, even if it requires lightening the weight from one set
+to the next, with about 2m between sets
+
+NB: Usually, the movements are big and compound, i.e. generate a lot of intensity
+NB: Not done in conjunction with other exercises - i.e. that's the whole exercise
+Completing the 10 reps is more important than the weight
+
+Do twice at week
+
+
+
+OPTIMAL REST TIMES
+Testosterone: 2m on the clock
+Hypertrophy and strength 2-5m 
+
+
+Volume and weight is the sweet spot for hypertrophy and strength
+when you start having to drop the weight you move away from strength and
+towards hypertrophy and endurance
+
+
+
+HOW TO ASSESS RECOVERY
+You can assess systemic recovery (nervous system, and it's ability to generate force)
+through 3 main tests:
+
+1: Heart Rate Variability
+* Your heart rate varies when you breathe.
+* Heart rate variability is good - you don't want a heart that is high or low
+  consistently over time.
+
+
+Do these tests first thing in the morning ideally
+2: Grip strength
+* Tests upper-lower motor neuron communication to generate isolated force
+* You can squeeze a scale and see how much force you can generate
+* If you can't generate as much force as normal (10-20% reduction) you're
+  still recovering
+
+
+3: Carbon dioxide tolerance
+* Measures your ability to engage the parasympathetic nervous system
+* Measures ability to engage diaphram
+* Wake up in the morning, inhale through your nose as deeply as possible
+  exhale all the way through the mouth
+* Repeat 4 times
+* Take a 5th inhale as deep as possible thru nose.
+  if you can expand your stomach as you do that, your diaphram is deeply engaged.
+* Hit the timer, and your goal is to release that air as slowly as you possibly can
+* stop the timer once you can no longer exhale any air
+* If your CO2 discard time is <25s, you're not necessarily recovered from yesterday.
+* If your CO2 discard time is 30-60s, you're in the green zone.
+* If your CO2 discard time is between 65-125s, you're nervous system is fully recovered.
+* If your discard times are dropping by 15-20% you're veering in the direction of not
+  recovering
+
+
+HOW TO END TRAINING
+* Engage the parasympathetic nervous system at the end of your training.
+* NSDR is a good way to do this.
+
+
+
+COLD FOR RECOVERY
+* Don't use cold within 4h of resistance training - it may counteract 
+  muscle growth and strengthening
+* It doesn't seem to hurt endurance though
+
+
+
+ANTIHISTAMINES AND RECOVERY:
+* Can prevent benefits of cardio or resistance training
+* Ibuprofin can interfere with endurance and resistance training
+* be careful with non-steroid anti-inflammatory drugs, try to avoid taking
+  4h before or after exercise
+
+
+
+SUPPLEMENTS FOR RECOVERY:
+* Take 1000mg or EPA - fish oil.
+* Magnesium malate: 
+
+
+
+
+ELECTROLYTES:
+Required for nerve to muscle communication.
+You need sufficient salt in your system.
+
+
+
+CREATINE:
+Definitively improves muscle performance
+Power output: 12-20%
+Hydration: Improved
+Fatigue: Reduced
+Cognition: Improved
+Hihydrotestosterone: Can be improved
+
+Creatine range: 
+68kg/150lb (4g)
+81/180lb (5g)
+
+	 
+
+BETA-ALANINE AND BEET JUICE
+Can improve performance on long-endurance exercises
+
+
+
+PROTEIN AND NUTRITION
+* Ingesting 0.7-3g of leucine amino acid helps
+  * You can get this from whole foods and high density proteins
+  * Particndularly meats and fish
+* You only need to eat about 2-4 times a day, really
+
+
+EXERCISE AND COGNITION
+* After exercise there's a reduction in oxygen in the brain
+* You can focus during standard training time to have your focus enhanced
+
+
+
+
+TIME OF DAY FOR TRAINING
+* Morning or afternoon doesn't really matter for hypertrophy and strength
+* If you wish to optimize time of day, training 30m, 3h, or 11h after 
+   	waking up would be optimal
+
+
+
+
+Summary:
+
+
+
+
+

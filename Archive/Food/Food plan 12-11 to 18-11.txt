@@ -1,0 +1,33 @@
+SUNDAY
+Dinner    : 
+
+
+MONDAY
+Breakfast : Salmon and eggs
+Lunch     : Sushi
+Dinner    : Carbogara
+
+TUESDAY
+Breakfast : Overnight oats
+Lunch     : 
+Dinner    : Lobster and scallops
+
+WEDNESDAY
+Breakfast :
+Lunch     :
+Dinner    : Fuego Nero
+
+THURSDAY
+Breakfast :
+Lunch     :
+Dinner    : Lemon chicken, rice
+
+FRIDAY
+Breakfast :
+Lunch     :
+Dinner    : Steak and potatos
+
+SATURDAY
+Breakfast :
+Lunch     :
+Dinner    :

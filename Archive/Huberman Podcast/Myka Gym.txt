@@ -1,0 +1,18 @@
+Myka Gym
+
+
+29/04 | N
+30/04 | N
+01/05 | Y
+02/05 | N
+03/05 | N
+04/05 | N
+05/05 | N
+06/05 | Y
+
+
+The rule:
+* 90 minutes after work, go to the gym
+* On days without work, go when I go. If you've got
+  something planned too bad. Should've known we're
+  going to the gym.

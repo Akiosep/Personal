@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Mixed HTML/CSS Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" style="border-bottom: 3px solid #2c7be5;">
+    <h1 style="margin-bottom: 0.25rem;">My Sample Web Page</h1>
+    <p class="tagline">A simple page with HTML structure and separate CSS</p>
+  </header>
+
+  <nav class="site-nav">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>
+        This page shows common HTML elements like headings, paragraphs, links,
+        lists, images, forms, tables, and semantic layout tags.
+      </p>
+      <img
+        src="https://via.placeholder.com/400x200"
+        alt="Placeholder example"
+        style="border-radius: 10px;"
+      />
+    </section>
+
+    <section id="features" class="card">
+      <h2>Features</h2>
+
+      <article>
+        <h3>What’s included</h3>
+        <ul>
+          <li>Semantic structure with <code>header</code>, <code>nav</code>, <code>main</code>, and <code>footer</code></li>
+          <li>A styled button and links</li>
+          <li>A table for sample data</li>
+          <li>A small contact form</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Sample Table</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Type</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Header</td>
+              <td>Semantic element</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Form</td>
+              <td>Interactive element</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Table</td>
+              <td>Content element</td>
+              <td>Included</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+      <button class="primary-button" style="box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+        Learn More
+      </button>
+    </section>
+
+    <aside class="sidebar">
+      <h2>Quick Note</h2>
+      <p>
+        This sidebar uses an <code>aside</code> element for content related to
+        the main page.
+      </p>
+    </aside>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Your email" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write something..."></textarea>
+
+        <button type="submit" class="primary-button">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="margin-top: 2rem;">
+    <p>&copy; 2026 My Sample Web Page</p>
+  </footer>
+</body>
+</html>
